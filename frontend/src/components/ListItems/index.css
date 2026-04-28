@@ -1,0 +1,40 @@
+.listItem{
+    border: 1px solid rgb(39, 39, 39);
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: 80%;
+}
+@media screen and (max-width:575px){
+    .listItem{
+        width: 100%;
+    }
+}
+@media screen and (min-width:1200px){
+    .listItem{
+        width: 60%;
+    }
+}
+.taskPara{
+    font-family: "Roboto";
+    font-size: 17px;
+}
+.actionCard{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 120px;
+}
+.selectCard{
+    outline: none;
+}
+.deleButton{
+    outline: none;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
